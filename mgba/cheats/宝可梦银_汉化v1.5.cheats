@@ -1,0 +1,25 @@
+!disabled
+# 钱 999999
+010F73D5
+014274D5
+013F75D5
+!disabled
+# 道具第1格=神奇糖果x99
+0120B8D5
+0163B9D5
+!disabled
+# 球袋第1格=大师球x99
+0101FDD5
+0163FED5
+!disabled
+# 敌人HP=1(秒杀)
+0100FFD0
+010100D1
+# 永久防虫喷雾(少遇野怪)
+01FFEBD9
+!disabled
+# 城都8个徽章
+01FF7CD5
+!disabled
+# 关都8个徽章
+01FF7DD5
